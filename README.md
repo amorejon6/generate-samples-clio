@@ -158,12 +158,15 @@ Output files retain their original filenames and detected delimiters. Input disc
 
 Clustering embeds all input rows without preliminary sampling. The script stores the CSV rows and embeddings in memory and computes an N-by-K distance matrix (where N is the number of data rows). Very large tables may therefore require substantial memory and computation. Embedding batches reduce inference batch memory, but do not remove these overall storage requirements. The semantic quality of clustering depends on the embedding model and the row serialization; long rows may be truncated by the model. CSV quoting and line endings may be normalized during export, although parsed cell values are preserved.
 
-## Funding and acknowledgements
+## Funding and Acknowledgements
 
-This work is supported by the following funding programme:
+This work has been supported by the following project and funding programme:
 
+- **Project:** Descubrimiento de datos basado en CatáLogos Inteligentes para espacios de datOs (CLIO).
 - **Funding organization / institution:** Ministerio para la Transformación Digital y de la Función Pública.
-- **Program or grant:** Convocatoria de ayudas programa de espacios de datos sectoriales para la transformación digital de los sectores productivos estratégicos mediante la creación de demostradores y casos de uso de espacios de compartición de datos.
-- **Project code / reference:** `TSI-100121-2024-24`.
+- **Program or grant:** Convocatoria 2024 para la concesión de ayudas, en el ámbito de la digitalización, para la transformación digital de los sectores productivos estratégicos mediante el desarrollo de productos y servicios tecnológicos para espacios de datos.
+- **Project code / reference:** TSI-100130-2024-69.
 
-![Institutional funding banner: European Union – NextGenerationEU, Government of Spain, Ministerio para la Transformación Digital y de la Función Pública, Plan de Recuperación, Transformación y Resiliencia, and Universidad de Alicante](images/banner-footer.png)
+<p align="center">
+  <img src="images/banner-footer.png" alt="Funding institutions and acknowledgements" width="100%">
+</p>
